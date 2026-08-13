@@ -7,4 +7,4 @@ authors:
 version: 1.0.0
 date-released: 2026-08-13
 license: MIT
-repository-code: "https://github.com/OWNER/distill-eeg2fmri"
+repository-code: "https://github.com/dayu-lab/distill-eeg2fmri"
