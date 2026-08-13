@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+python-multipart
+h5py
+imageio
+imageio-ffmpeg
+nibabel
+numpy
+Pillow
+torch>=2.5
+diffusers

@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite this repository."
+title: "Distill EEG2fMRI"
+type: software
+authors:
+  - name: "Distill EEG2fMRI contributors"
+version: 1.0.0
+date-released: 2026-08-13
+license: MIT
+repository-code: "https://github.com/OWNER/distill-eeg2fmri"

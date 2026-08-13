@@ -1,0 +1,13 @@
+name: distill-eeg2fmri
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - pytorch>=2.5
+  - pytorch-cuda=12.4
+  - pip:
+      - -r requirements.txt
+      - -r production_service/requirements.txt

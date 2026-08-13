@@ -1,0 +1,20 @@
+{
+  "tasks": {
+    "tp": {
+      "predictions": "/path/to/tp_predictions.npy",
+      "timestamps": "/path/to/tp_timestamps.npy"
+    },
+    "monkey1": {
+      "predictions": "/path/to/monkey1_predictions.npy",
+      "timestamps": "/path/to/monkey1_timestamps.npy"
+    },
+    "monkey2": {
+      "predictions": "/path/to/monkey2_predictions.npy",
+      "timestamps": "/path/to/monkey2_timestamps.npy"
+    },
+    "monkey5": {
+      "predictions": "/path/to/monkey5_predictions.npy",
+      "timestamps": "/path/to/monkey5_timestamps.npy"
+    }
+  }
+}

@@ -1,0 +1,67 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Secrets and machine-local configuration
+.env
+.env.*
+!.env.example
+*.local.json
+
+# EEG, fMRI, and intermediate scientific data
+*.h5
+*.hdf5
+*.npy
+*.npz
+*.nii
+*.nii.gz
+*.vhdr
+*.vmrk
+*.eeg
+*.dat
+
+# Model weights and experiment artifacts
+*.pth
+*.pt
+*.ckpt
+checkpoints/
+results/
+logs/
+outputs/
+runtime_media/
+data/
+artifacts/
+releases/
+
+# Generated media and reports
+plots/
+reports/
+*.gif
+*.mp4
+*.png
+*.jpg
+*.jpeg
+
+# Private/internal notes
+HANDOFF.md
+*_private.*
+
+# Temporary files
+*.tmp
+*.temp
+*.log
